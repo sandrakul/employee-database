@@ -1,5 +1,5 @@
-lab1Output: lab1A.o lab1B.o lab1Main.o
-	gcc lab1A.o lab1B.o lab1Main.o -o lab1_output
+empdatabaseOutput: load.o search.o main.o
+	gcc load.o search.o main.o -o emp_database_output
 
 load.o: load.c
 	gcc -Wall -std=c99 -c load.c
